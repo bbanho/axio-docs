@@ -3,13 +3,6 @@ name: Deploy docs to GitHub Pages
 on:
   push:
     branches: [main]
-    paths:
-      - "**/*.md"
-      - "**/*.mts"
-      - "package.json"
-      - "package-lock.json"
-      - ".github/workflows/deploy.yml"
-      - "public/**"
   workflow_dispatch:
 
 permissions:
