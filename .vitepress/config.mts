@@ -16,7 +16,7 @@ export default defineConfig({
       {
         text: 'Projetos',
         items: [
-          { text: 'Ampla', link: '/ampla/' },
+{ text: 'Pdv', link: '/pdv/' },
         ],
       },
     ],

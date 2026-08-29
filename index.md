@@ -8,7 +8,7 @@ por ordem de chegada — amanhã você adiciona `/intra/`, depois `/nexus/`, etc
 
 ## Projetos
 
-- **[Ampla](/ampla/)** — documentação do Ampla Vendas.
+- **[Pdv](/pdv/)** — documentação da estrutura de UI desacoplada (padrão axio-docs).
 
 ---
 
