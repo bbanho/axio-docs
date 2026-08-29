@@ -2,6 +2,9 @@
 
 Documentação central de todos os repositórios públicos da Axio, publicada em **docs.axio.eng.br** (GitHub Pages).
 
+> 📘 **Para operação formal e decisões de arquitetura (ADR + runbook), leia [`ADMINISTRACAO.md`](./ADMINISTRACAO.md).**
+> É a fonte de verdade para futuros agentes/engenheiros sobre topologia, DNS, GitHub Pages e runbooks.
+
 ## Convenção de URLs
 
 | Padrão | Exemplo | Descrição |
