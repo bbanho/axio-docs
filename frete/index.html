@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Frete — Documentação</title>
+  <meta name="description" content="Documentação do repositório frete (Panfleto de Fretes &amp; Mudanças)." />
+  <style>
+    :root { --bg:#0b0f14; --panel:#111824; --line:#223044; --txt:#e6edf5; --muted:#8aa0b8; --accent:#4f9cf9; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family:"Inter",system-ui,sans-serif; background:var(--bg); color:var(--txt); line-height:1.6; }
+    header { padding:40px 24px 20px; border-bottom:1px solid var(--line); background:linear-gradient(180deg,#0d1420,#0b0f14); }
+    main { max-width:820px; margin:0 auto; padding:28px 24px; }
+    h1 { font-size:26px; margin:0 0 6px; }
+    .meta { color:var(--muted); font-size:13px; }
+    a { color:var(--accent); }
+    .card { background:var(--panel); border:1px solid var(--line); border-radius:12px; padding:20px; margin:16px 0; }
+    .card h3 { margin:0 0 6px; font-size:18px; }
+    .tag { display:inline-block; background:var(--panel); border:1px solid var(--line); border-radius:6px; padding:2px 8px; font-size:12px; color:var(--muted); margin-right:6px; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Panfleto de Fretes &amp; Mudanças</h1>
+    <div class="meta">Repo: <code>bbanho/frete</code> · App: <a href="https://frete.axio.eng.br">frete.axio.eng.br</a> · Docs: <code>docs.axio.eng.br/frete</code></div>
+    <div style="margin-top:10px">
+      <span class="tag">React</span>
+      <span class="tag">Vite</span>
+      <span class="tag">Tailwind</span>
+      <span class="tag">Gemini API</span>
+    </div>
+  </header>
+  <main>
+    <div class="card">
+      <h3>Visão geral</h3>
+      <p>Gerador e divulgador de panfletos de fretes com foto do caminhão, telefone em destaque, alta legibilidade e compatibilidade web e mobile.</p>
+      <p><strong>App online:</strong> <a href="https://frete.axio.eng.br">frete.axio.eng.br</a></p>
+    </div>
+    <div class="card">
+      <h3>Stack</h3>
+      <ul>
+        <li>React 19 + Vite 6 + TypeScript</li>
+        <li>Tailwind CSS 4</li>
+        <li>Google Gemini API (geração de panfletos)</li>
+        <li>QRCode + exportação de imagem (html-to-image / html2canvas)</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Scripts</h3>
+      <p><code>npm run dev</code> — servidor de desenvolvimento (porta 3000)<br/>
+      <code>npm run build</code> — build de produção em <code>dist/</code><br/>
+      <code>npm run lint</code> — typecheck (tsc --noEmit)</p>
+    </div>
+  </main>
+</body>
+</html>
