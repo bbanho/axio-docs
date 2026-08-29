@@ -3,123 +3,19 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Axio Docs — Documentação dos Repositórios</title>
-  <meta name="description" content="Documentação central de todos os repositórios públicos da Axio." />
+  <title>Axio Docs</title>
+  <meta name="robots" content="noindex, nofollow" />
   <style>
-    :root { --bg:#0b0f14; --panel:#111824; --line:#223044; --txt:#e6edf5; --muted:#8aa0b8; --accent:#4f9cf9; }
-    * { box-sizing:border-box; }
-    body { margin:0; font-family:"Inter",system-ui,-apple-system,sans-serif; background:var(--bg); color:var(--txt); line-height:1.5; }
-    header { padding:48px 24px 24px; text-align:center; border-bottom:1px solid var(--line); background:linear-gradient(180deg,#0d1420,#0b0f14); }
-    header h1 { margin:0 0 4px; font-size:28px; letter-spacing:-.02em; }
-    header p { margin:0; color:var(--muted); }
-    main { max-width:960px; margin:0 auto; padding:24px; }
-    input[type=search] { width:100%; padding:12px 16px; border-radius:10px; border:1px solid var(--line); background:var(--panel); color:var(--txt); font-size:15px; margin-bottom:24px; outline:none; }
-    input[type=search]:focus { border-color:var(--accent); }
-    .group { margin-bottom:28px; }
-    .group h2 { font-size:15px; text-transform:uppercase; letter-spacing:.06em; color:var(--muted); margin:0 0 12px; }
-    .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:12px; }
-    a.card { display:block; padding:16px; background:var(--panel); border:1px solid var(--line); border-radius:12px; text-decoration:none; color:var(--txt); transition:border-color .15s, transform .15s; }
-    a.card:hover { border-color:var(--accent); transform:translateY(-2px); }
-    a.card h3 { margin:0 0 4px; font-size:16px; }
-    a.card code { color:var(--accent); font-size:12px; }
-    a.card p { margin:6px 0 0; font-size:13px; color:var(--muted); min-height:38px; }
-    footer { text-align:center; padding:32px; color:var(--muted); font-size:13px; border-top:1px solid var(--line); }
-    .hidden { display:none; }
+    body { font-family: system-ui, sans-serif; background:#0b0f14; color:#e6edf5; display:flex; align-items:center; justify-content:center; min-height:100vh; margin:0; }
+    .box { text-align:center; }
+    h1 { font-size:22px; margin-bottom:8px; }
+    p { color:#8aa0b8; }
   </style>
 </head>
 <body>
-  <header>
+  <div class="box">
     <h1>Axio Docs</h1>
-    <p>Documentação central de todos os repositórios públicos</p>
-  </header>
-  <main>
-    <input id="search" type="search" placeholder="Buscar repositório..." autofocus />
-    <div id="groups"></div>
-  </main>
-  <footer>Axio · docs.axio.eng.br · GitHub Pages</footer>
-
-<script id="data" type="application/json">
-{
-  "repoName": "axio-docs",
-  "repos": {
-    "Aplicações e Produtos": [
-      {"name": "ampla", "desc": "Wiki técnica Ampla Vendas ERP — PWA Offline-First de força de vendas (arquitetura, engenharia, componentes).", "url": "ampla", "hasDocs": true},
-      {"name": "frete", "desc": "Panfleto de Fretes &amp; Mudanças — gerador de panfletos com foto do caminhão e telefone em destaque.", "url": "frete", "app": "https://frete.axio.eng.br", "hasDocs": true},
-      {"name": "axio-site", "desc": "Site institucional da Axio."},
-      {"name": "blog-vite-react", "desc": "Blog em Vite + React."},
-      {"name": "contabil", "desc": "UX/UI com foco em interação natural sobre linguagem natural."},
-      {"name": "toolbox", "desc": "Conjunto de ferramentas utilitárias."},
-      {"name": "gemini-clipboard", "desc": "Clipboard secundário com processamento via LLM antes do colar."}
-    ],
-    "Plataformas e Sistemas": [
-      {"name": "nexus-os", "desc": "Sistema operacional/memória neural."},
-      {"name": "nexus-plasm", "desc": "Módulo de conhecimento da rede NEXUS."},
-      {"name": "nexus3d", "desc": "Visualização 3D relacionada ao ecossistema NEXUS."},
-      {"name": "intraclinica-os", "desc": "Sistema para clínicas."},
-      {"name": "pipepusher", "desc": "Pipelines e envio de dados."},
-      {"name": "hypertree", "desc": "Estruturas/árvores hierárquicas."}
-    ],
-    "Agentes e Automação": [
-      {"name": "agentic-change-ledger", "desc": "Change-ledger, task-packet, wave execution e templates para entrega de software assistida por IA."},
-      {"name": "agente-supervisor", "desc": "Agente supervisor."},
-      {"name": "axio-polc", "desc": "Autonomous Identity Protocol — Proof of Local Context Probe."}
-    ],
-    "Infraestrutura e DevOps": [
-      {"name": "pxe-aurora-server", "desc": "Instalador em massa via PXE boot."},
-      {"name": "syncbridge", "desc": "Sincronização e pontes entre sistemas."},
-      {"name": "memory_leak", "desc": "Estudo/instrumento sobre vazamentos de memória."},
-      {"name": "raw-cognition", "desc": "Cognição bruta."},
-      {"name": "entest", "desc": "Testes."},
-      {"name": "rasc", "desc": "Repositório rasc."}
-    ],
-    "Educacional e Laboratórios": [
-      {"name": "sql-playground", "desc": "SQL playground didático — dados próximos da sua query."},
-      {"name": "sculptecturer", "desc": "Exploração arquitetural orientada a hipóteses para sistemas complexos."},
-      {"name": "CUDA_Learning_Week", "desc": "Aprendizado de CUDA."},
-      {"name": "tesifite", "desc": "Repo tesifite."},
-      {"name": "prot_sabao", "desc": "Protótipo sabão."},
-      {"name": "prot_recic", "desc": "Protótipo reciclagem."},
-      {"name": "_ctrlv", "desc": "Repo _ctrlv."},
-      {"name": "astro-platform-starter", "desc": "Starter de plataforma Astro."},
-      {"name": "pyx-web", "desc": "Web PYX."},
-      {"name": "GALIO_NT", "desc": "GALIO_NT — feito com Reflex (Python)."},
-      {"name": "NeuroLibDependencies", "desc": "Instalador automatizado de dependências."}
-    ]
-  }
-}
-</script>
-
-<script>
-  const data = JSON.parse(document.getElementById('data').textContent);
-  const basePath = '/';
-  const groupsEl = document.getElementById('groups');
-  const searchEl = document.getElementById('search');
-
-  function render(filter) {
-    groupsEl.innerHTML = '';
-    for (const [title, repos] of Object.entries(data.repos)) {
-      const list = repos.filter(r => !filter || r.name.toLowerCase().includes(filter));
-      if (!list.length) continue;
-      const group = document.createElement('div');
-      group.className = 'group';
-      const h = document.createElement('h2');
-      h.textContent = title;
-      const grid = document.createElement('div');
-      grid.className = 'grid';
-      for (const r of list) {
-        const a = document.createElement('a');
-        a.className = 'card';
-        a.href = basePath + (r.hasDocs !== false ? (r.url || r.name) : '#');
-        a.innerHTML = '<h3>' + r.name + '</h3><code>docs.axio.eng.br/' + (r.hasDocs !== false ? (r.url || r.name) : '—') + '</code>' + (r.app ? '<code> · ' + r.app + '</code>' : '') + '<p>' + (r.desc || '') + '</p>';
-        grid.appendChild(a);
-      }
-      group.appendChild(h);
-      group.appendChild(grid);
-      groupsEl.appendChild(group);
-    }
-  }
-  searchEl.addEventListener('input', () => render(searchEl.value.trim().toLowerCase()));
-  render('');
-</script>
+    <p>A documentação desta organização é privada e não é publicada publicamente.</p>
+  </div>
 </body>
 </html>
