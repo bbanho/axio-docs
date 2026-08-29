@@ -10,7 +10,7 @@ export default defineConfig({
   themeConfig: {
     nav: [
       { text: 'Início', link: '/' },
-      { text: 'Ampla', link: '/ampla/' },
+      { text: 'Pdv', link: '/pdv/' },
     ],
     sidebar: [
       {
